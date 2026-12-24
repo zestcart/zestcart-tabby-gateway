@@ -1,0 +1,366 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Tabby 1.0.2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: tabby-gateway\n"
+
+#. Plugin Name of the plugin
+#: tabby-gateway.php
+msgid "ZestCart Tabby"
+msgstr "ZestCart Tabby"
+
+#. Description of the plugin
+#: tabby-gateway.php
+#: src/manifest-strings.php:11
+msgid "Let shoppers split their purchase into instalments with Tabby, or pay in full. Tabby’s own page handles approval."
+msgstr "Laissez vos clients payer en plusieurs fois avec Tabby, ou en une fois. La page de Tabby gère l’approbation."
+
+#. Author of the plugin
+#: tabby-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#. Author URI of the plugin
+#: tabby-gateway.php
+msgid "https://zestcart.io"
+msgstr "https://zestcart.io"
+
+#: src/class-tabby-gateway.php:124
+msgid "Pay later with Tabby"
+msgstr "Payez plus tard avec Tabby"
+
+#: src/class-tabby-gateway.php:131
+msgid "Split your purchase into instalments with Tabby, or pay in full — on Tabby’s secure page."
+msgstr "Payez en plusieurs fois avec Tabby, ou en une fois, sur la page sécurisée de Tabby."
+
+#: src/class-tabby-gateway.php:143
+msgid "Secret key"
+msgstr "Clé secrète"
+
+#: src/class-tabby-gateway.php:145
+msgid "From your Tabby merchant dashboard. Test keys start with sk_test_ and live keys start with sk_. Public keys start with pk_ and are not accepted here. This key authenticates every server call — never share it or put it in theme code."
+msgstr "Depuis votre tableau de bord marchand Tabby. Les clés de test commencent par sk_test_ et les clés réelles par sk_. Les clés publiques commencent par pk_ et ne sont pas acceptées ici. Cette clé authentifie chaque appel serveur : ne la partagez jamais et ne la mettez pas dans le code du thème."
+
+#: src/class-tabby-gateway.php:149
+msgid "Merchant code"
+msgstr "Code marchand"
+
+#: src/class-tabby-gateway.php:151
+msgid "Shown beside the keys in your Tabby dashboard. Tabby rejects a checkout without it, and it is also the X-Merchant-Code value used when the webhook is registered."
+msgstr "Affiché à côté des clés dans votre tableau de bord Tabby. Tabby refuse un paiement sans lui, et c’est aussi la valeur X-Merchant-Code utilisée à l’enregistrement du webhook."
+
+#: src/class-tabby-gateway.php:155
+msgid "Region"
+msgstr "Région"
+
+#: src/class-tabby-gateway.php:158
+msgid "United Arab Emirates (api.tabby.ai)"
+msgstr "Émirats arabes unis (api.tabby.ai)"
+
+#: src/class-tabby-gateway.php:159
+msgid "Saudi Arabia (api.tabby.sa)"
+msgstr "Arabie saoudite (api.tabby.sa)"
+
+#: src/class-tabby-gateway.php:161
+msgid "Where your Tabby merchant account lives, not where the store is hosted. A key from one region is refused by the other region’s host."
+msgstr "La région de votre compte marchand Tabby, pas celle où la boutique est hébergée. Une clé d’une région est refusée par l’hôte de l’autre."
+
+#: src/class-tabby-gateway.php:165
+msgid "Public key"
+msgstr "Clé publique"
+
+#: src/class-tabby-gateway.php:166
+msgid "Starts with pk_test_ or pk_, next to the secret key in your Tabby dashboard. Needed for the Tabby messages on product, cart and checkout pages; it is safe to show in the browser."
+msgstr "Commence par pk_test_ ou pk_, à côté de la clé secrète dans votre tableau de bord Tabby. Nécessaire pour les messages Tabby sur les pages produit, panier et paiement ; elle peut être affichée dans le navigateur sans risque."
+
+#: src/class-tabby-gateway.php:170
+msgid "Tabby messages on the store"
+msgstr "Messages Tabby sur la boutique"
+
+#: src/class-tabby-gateway.php:173
+msgid "Show them on product, cart and checkout pages"
+msgstr "Les afficher sur les pages produit, panier et paiement"
+
+#: src/class-tabby-gateway.php:174
+msgid "Don’t show them"
+msgstr "Ne pas les afficher"
+
+#: src/class-tabby-gateway.php:176
+msgid "Tabby’s own \"4 interest-free payments\" messages, drawn by Tabby’s script: under the price on a product page, under the cart total, and under Tabby at checkout. Tabby recommends them, and they need the public key."
+msgstr "Les messages « 4 paiements sans intérêts » de Tabby, affichés par le script de Tabby : sous le prix sur une page produit, sous le total du panier et sous Tabby au paiement. Tabby les recommande, et ils nécessitent la clé publique."
+
+#: src/class-tabby-gateway.php:180
+msgid "Webhook secret"
+msgstr "Secret du webhook"
+
+#: src/class-tabby-gateway.php:181
+msgid "Recommended. Tabby does not sign its webhooks, so this add-on asks Tabby to echo a secret of your choosing in the X-Auth-Key header. Use a long random string, give Tabby the same value when you register the webhook, and paste it here. Without it, this endpoint accepts any caller that names a real payment."
+msgstr "Recommandé. Tabby ne signe pas ses webhooks : ce module demande donc à Tabby de renvoyer un secret de votre choix dans l’en-tête X-Auth-Key. Utilisez une longue chaîne aléatoire, donnez la même valeur à Tabby lors de l’enregistrement du webhook et collez-la ici. Sans lui, ce point d’accès accepte tout appel qui cite un vrai paiement."
+
+#: src/class-tabby-gateway.php:185
+msgid "When to take the money"
+msgstr "Quand encaisser"
+
+#: src/class-tabby-gateway.php:188
+msgid "Capture as soon as Tabby approves"
+msgstr "Capturer dès l’approbation de Tabby"
+
+#: src/class-tabby-gateway.php:189
+msgid "Only authorise — capture later from the Tabby dashboard"
+msgstr "Autoriser seulement — capturer plus tard depuis le tableau de bord Tabby"
+
+#: src/class-tabby-gateway.php:191
+msgid "An authorised payment is a reservation, not money. Tabby captures whatever is left by itself 21 days after authorisation, so waiting means the store is paid on Tabby’s schedule."
+msgstr "Un paiement autorisé est une réservation, pas de l’argent. Tabby capture d’elle-même le reste 21 jours après l’autorisation : attendre signifie être payé selon le calendrier de Tabby."
+
+#: src/class-tabby-gateway.php:195
+msgid "Tabby page language"
+msgstr "Langue de la page Tabby"
+
+#: src/class-tabby-gateway.php:198
+msgid "Let the store language decide"
+msgstr "Selon la langue de la boutique"
+
+#: src/class-tabby-gateway.php:199
+msgid "Arabic"
+msgstr "Arabe"
+
+#: src/class-tabby-gateway.php:200
+msgid "English"
+msgstr "Anglais"
+
+#: src/class-tabby-gateway.php:257
+msgid "That is a public key. Server calls need the secret key, which starts with sk_test_ in test mode and sk_ in live mode."
+msgstr "C’est une clé publique. Les appels serveur ont besoin de la clé secrète, qui commence par sk_test_ en test et par sk_ en réel."
+
+#: src/class-tabby-gateway.php:258
+msgid "A Tabby secret key starts with sk_test_ in test mode, or sk_ in live mode."
+msgstr "Une clé secrète Tabby commence par sk_test_ en test, ou par sk_ en réel."
+
+#: src/class-tabby-gateway.php:264
+msgid "Enter the merchant code from your Tabby dashboard — Tabby rejects a checkout without it."
+msgstr "Saisissez le code marchand de votre tableau de bord Tabby : Tabby refuse un paiement sans lui."
+
+#: src/class-tabby-gateway.php:266
+msgid "A merchant code is letters, digits, dots, dashes and underscores only — check for a stray space or quote."
+msgstr "Un code marchand ne contient que des lettres, chiffres, points, tirets et tirets bas : vérifiez qu’il n’y a pas d’espace ou de guillemet en trop."
+
+#: src/class-tabby-gateway.php:272
+msgid "Choose the region your Tabby merchant account is in."
+msgstr "Choisissez la région de votre compte marchand Tabby."
+
+#: src/class-tabby-gateway.php:279
+msgid "That is the secret key. Never put it here: this key is shown in the browser. Use the public key, which starts with pk_test_ or pk_."
+msgstr "C’est la clé secrète. Ne la mettez jamais ici : cette clé est affichée dans le navigateur. Utilisez la clé publique, qui commence par pk_test_ ou pk_."
+
+#: src/class-tabby-gateway.php:280
+msgid "A Tabby public key starts with pk_test_ in test mode, or pk_ in live mode."
+msgstr "Une clé publique Tabby commence par pk_test_ en mode test, ou pk_ en mode réel."
+
+#: src/class-tabby-gateway.php:284
+msgid "Choose whether to show the Tabby messages."
+msgstr "Choisissez d’afficher ou non les messages Tabby."
+
+#: src/class-tabby-gateway.php:290
+msgid "Use a longer value — this shared secret is the only proof that a webhook came from Tabby. Thirty-two random characters is a good length."
+msgstr "Utilisez une valeur plus longue : ce secret partagé est la seule preuve qu’un webhook vient de Tabby. Trente-deux caractères aléatoires est une bonne longueur."
+
+#: src/class-tabby-gateway.php:294
+msgid "Choose whether Tabby should capture the payment or only authorise it."
+msgstr "Choisissez si Tabby doit capturer le paiement ou seulement l’autoriser."
+
+#: src/class-tabby-gateway.php:298
+msgid "Choose a language for the Tabby pages."
+msgstr "Choisissez une langue pour les pages Tabby."
+
+#. translators: %s: ISO currency code the order is in.
+#: src/class-tabby-gateway.php:322
+#, php-format
+msgid "orders in %s cannot be paid with Tabby."
+msgstr "les commandes en %s ne peuvent pas être payées avec Tabby."
+
+#: src/class-tabby-gateway.php:327
+msgid "the order total is zero."
+msgstr "le total de la commande est nul."
+
+#: src/class-tabby-gateway.php:340
+msgid "Tabby needs a name, email address and phone number for the shopper; one of them is missing from the order’s billing details."
+msgstr "Tabby a besoin d’un nom, d’une adresse e-mail et d’un numéro de téléphone pour le client ; l’un d’eux manque dans les informations de facturation de la commande."
+
+#: src/class-tabby-gateway.php:341
+msgid "Tabby needs your name, email address and phone number. Please add them to your billing details and try again."
+msgstr "Tabby a besoin de votre nom, de votre adresse e-mail et de votre numéro de téléphone. Ajoutez-les à vos informations de facturation et réessayez."
+
+#. translators: %s: Tabby's machine-readable rejection reason.
+#. translators: %s: Tabby's rejection reason.
+#: src/class-tabby-gateway.php:422
+#: src/class-tabby-gateway.php:432
+#, php-format
+msgid "Tabby rejected the checkout session (%s)."
+msgstr "Tabby a refusé la session de paiement (%s)."
+
+#. translators: %s: Tabby's rejection reason.
+#: src/class-tabby-gateway.php:455
+#, php-format
+msgid "Tabby offered no payment page (%s)."
+msgstr "Tabby n’a proposé aucune page de paiement (%s)."
+
+#: src/class-tabby-gateway.php:470
+msgid "Tabby returned no payment page."
+msgstr "Tabby n’a renvoyé aucune page de paiement."
+
+#. translators: 1: Tabby payment id, 2: order number.
+#: src/class-tabby-gateway.php:486
+#, php-format
+msgid "Tabby payment %1$s created for order %2$s."
+msgstr "Paiement Tabby %1$s créé pour la commande %2$s."
+
+#: src/class-tabby-gateway.php:611
+msgid "This order has no Tabby payment to refund. If the shopper paid after the order was cancelled, refund it from the Tabby dashboard."
+msgstr "Cette commande n’a aucun paiement Tabby à rembourser. Si le client a payé après l’annulation de la commande, remboursez-le depuis le tableau de bord Tabby."
+
+#: src/class-tabby-gateway.php:617
+msgid "Refund amount must be at least 1."
+msgstr "Le montant du remboursement doit être d’au moins 1."
+
+#. translators: %s: error from Tabby.
+#: src/class-tabby-gateway.php:644
+#, php-format
+msgid "Tabby refused the refund: %s"
+msgstr "Tabby a refusé le remboursement : %s"
+
+#. translators: 1: refund amount, 2: Tabby payment id.
+#: src/class-tabby-gateway.php:652
+#, php-format
+msgid "Refunded %1$s through Tabby (payment %2$s)."
+msgstr "%1$s remboursé via Tabby (paiement %2$s)."
+
+#: src/class-tabby-gateway.php:943
+msgid "Item"
+msgstr "Article"
+
+#: src/class-tabby-gateway.php:982
+#: src/class-tabby-gateway.php:1110
+msgid "Shipping and tax"
+msgstr "Livraison et taxes"
+
+#: src/class-tabby-gateway.php:1044
+msgid "This order is above your current Tabby spending limit. Try a smaller cart, or choose another way to pay."
+msgstr "Cette commande dépasse votre limite de dépenses Tabby actuelle. Essayez un panier plus petit ou choisissez un autre moyen de paiement."
+
+#: src/class-tabby-gateway.php:1047
+msgid "This order is below the minimum Tabby accepts. Add another item, or choose another way to pay."
+msgstr "Cette commande est inférieure au minimum accepté par Tabby. Ajoutez un article ou choisissez un autre moyen de paiement."
+
+#: src/class-tabby-gateway.php:1050
+msgid "Tabby is not able to approve this purchase. You have not been charged — please choose another way to pay."
+msgstr "Tabby ne peut pas approuver cet achat. Vous n’avez pas été débité. Veuillez choisir un autre moyen de paiement."
+
+#: src/class-tabby-gateway.php:1053
+msgid "Tabby is not available for this order right now. You have not been charged — please choose another way to pay."
+msgstr "Tabby n’est pas disponible pour cette commande pour le moment. Vous n’avez pas été débité. Veuillez choisir un autre moyen de paiement."
+
+#: src/class-tabby-gateway.php:1078
+#: src/class-tabby-gateway.php:1097
+msgid "General"
+msgstr "Général"
+
+#. translators: %s: order number.
+#: src/class-tabby-gateway.php:1093
+#, php-format
+msgid "Order %s"
+msgstr "Commande %s"
+
+#: src/class-tabby-gateway.php:1111
+msgid "Order adjustment"
+msgstr "Ajustement de commande"
+
+#. translators: 1: reference on the payment, 2: this order's reference.
+#: src/class-tabby-gateway.php:1300
+#, php-format
+msgid "Tabby payment ignored: it references %1$s, not this order (%2$s)."
+msgstr "Paiement Tabby ignoré : il fait référence à %1$s, pas à cette commande (%2$s)."
+
+#. translators: 1: currency on the payment, 2: the order's currency.
+#: src/class-tabby-gateway.php:1316
+#, php-format
+msgid "Tabby payment ignored: it is in %1$s but the order is in %2$s."
+msgstr "Paiement Tabby ignoré : il est en %1$s mais la commande est en %2$s."
+
+#. translators: 1: amount Tabby reports, 2: amount the order is for.
+#: src/class-tabby-gateway.php:1328
+#, php-format
+msgid "Tabby payment ignored: it is for %1$s but the order is for %2$s."
+msgstr "Paiement Tabby ignoré : il est de %1$s mais la commande est de %2$s."
+
+#: src/class-tabby-gateway.php:1399
+msgid "Tabby confirms a payment in another currency; the order was not marked paid."
+msgstr "Tabby confirme un paiement dans une autre devise ; la commande n’a pas été marquée payée."
+
+#. translators: 1: amount Tabby reports, 2: order total.
+#: src/class-tabby-gateway.php:1417
+#, php-format
+msgid "Tabby confirms a payment of %1$s but the order is %2$s; the order was not marked paid."
+msgstr "Tabby confirme un paiement de %1$s mais la commande est de %2$s ; la commande n’a pas été marquée payée."
+
+#. translators: %s: error from Tabby.
+#: src/class-tabby-gateway.php:1440
+#, php-format
+msgid "Tabby authorised the payment but the capture failed: %s The order was left unpaid — capture it from the Tabby dashboard, or let the return page retry."
+msgstr "Tabby a autorisé le paiement mais la capture a échoué : %s La commande reste impayée : capturez-la depuis le tableau de bord Tabby, ou laissez la page de retour réessayer."
+
+#: src/class-tabby-gateway.php:1456
+msgid "Tabby authorised this payment but it has not been captured. Capture it from the Tabby dashboard — Tabby captures whatever is left by itself 21 days after authorisation."
+msgstr "Tabby a autorisé ce paiement mais il n’a pas été capturé. Capturez-le depuis le tableau de bord Tabby ; Tabby capture d’elle-même le reste 21 jours après l’autorisation."
+
+#. translators: 1: Tabby status, 2: Tabby payment id.
+#: src/class-tabby-gateway.php:1485
+#, php-format
+msgid "Tabby payment %2$s is %1$s — the shopper was not approved (or the 20-minute session expired). The order is still unpaid."
+msgstr "Le paiement Tabby %2$s est %1$s : le client n’a pas été approuvé (ou la session de 20 minutes a expiré). La commande reste impayée."
+
+#. translators: %s: error from Tabby.
+#: src/class-tabby-gateway.php:1540
+#, php-format
+msgid "Tabby refused the capture: %s"
+msgstr "Tabby a refusé la capture : %s"
+
+#. translators: 1: HTTP status code, 2: message from Tabby, 3: region label.
+#: src/class-tabby-gateway.php:1607
+#, php-format
+msgid "Tabby refused the credentials (HTTP %1$d): %2$s Check that the secret key belongs to this merchant account and to the “%3$s” region."
+msgstr "Tabby a refusé les identifiants (HTTP %1$d) : %2$s Vérifiez que la clé secrète appartient à ce compte marchand et à la région « %3$s »."
+
+#. translators: 1: message from Tabby, 2: region label.
+#: src/class-tabby-gateway.php:1620
+#, php-format
+msgid "Tabby did not recognise that request (HTTP 404): %1$s The usual cause is a region mismatch — this store is set to “%2$s”, and a key from the other region is refused there."
+msgstr "Tabby n’a pas reconnu cette requête (HTTP 404) : %1$s La cause habituelle est une erreur de région : cette boutique est réglée sur « %2$s », et une clé de l’autre région y est refusée."
+
+#: src/class-tabby-gateway.php:1630
+msgid "Tabby is rate limiting this store (HTTP 429). The call is safe to retry."
+msgstr "Tabby limite le débit de cette boutique (HTTP 429). L’appel peut être relancé sans risque."
+
+#. translators: %d: HTTP status code.
+#: src/class-tabby-gateway.php:1689
+#, php-format
+msgid "HTTP %d"
+msgstr "HTTP %d"
+
+#. translators: %s: technical reason.
+#: src/class-tabby-gateway.php:1702
+#, php-format
+msgid "Tabby couldn’t start the payment: %s"
+msgstr "Tabby n’a pas pu lancer le paiement : %s"
+
+#: src/class-tabby-gateway.php:1703
+msgid "We couldn’t open the Tabby payment page. You have not been charged — please try again or use another payment method."
+msgstr "Nous n’avons pas pu ouvrir la page de paiement Tabby. Vous n’avez pas été débité. Réessayez ou utilisez un autre moyen de paiement."
+
+#: src/manifest-strings.php:10
+msgid "Tabby"
+msgstr "Tabby"
