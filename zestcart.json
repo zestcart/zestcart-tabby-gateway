@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "tabby-gateway",
+	"name": "Tabby",
+	"version": "1.0.0",
+	"description": "Let shoppers split their purchase into instalments with Tabby, or pay in full. Tabby’s own page handles approval.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "tabby-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}
